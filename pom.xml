@@ -9,7 +9,7 @@
 
     <groupId>com.banking.automation</groupId>
 
-    <artifactId>banking-automation-framework</artifactId>
+    <artifactId>banking-selenium-framework</artifactId>
 
     <version>1.0-SNAPSHOT</version>
 
